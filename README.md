@@ -14,13 +14,13 @@ One line, in the voice of a game studio statement quietly falling apart:
 
 Judge-scored one-liner briefs reward one mechanism and one incident: a precise number that does arithmetic (7 days = the shredder's weekly cycle), a specific physical object (the master drive), and an absurd visual escalation (the drive is lunch) instead of a stock reason about polish, bugs, or a difficult year. The voice is a real studio update decaying into operational embarrassment.
 
-## Run it
+## Running it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./output node main.ts
 ```
 
-Writes the line to `output/entry.txt`.
+It writes the entry line to `output/entry.txt`.
 
 ---
 
